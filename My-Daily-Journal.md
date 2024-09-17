@@ -1,0 +1,1 @@
+**Hallo, dit is mijn dagelijks journal. Hierin ga ik dagelijks minimaal drie dingen delen die ik heb geleerd en wat ik nog wil leren.**
