@@ -1,4 +1,4 @@
-**Hallo, dit is mijn dagelijks journal. Hierin ga ik dagelijks minimaal drie dingen delen die ik heb geleerd en wat ik nog wil leren.**
+**Hallo, dit is mijn dagelijks journal. Hierin deel ik wat ik die dag in de klas of thuis heb geleerd, en wat ik eventueel nog verder wil leren.**
 
 
 #  dinsdag 3/9
