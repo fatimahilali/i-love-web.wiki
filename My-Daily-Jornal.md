@@ -101,3 +101,10 @@ Vandaag heb ik verder gewerkt aan de squadpage en de puntjes op de i gezet. Ik h
 # Donderdag 19/09
 
 
+
+
+Maandag 20/09
+noem 3 dingen die je geleerd hebt
+wat ga e allemaal toepassen.
+layout, grid,
+
