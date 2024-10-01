@@ -100,11 +100,163 @@ Vandaag heb ik verder gewerkt aan de squadpage en de puntjes op de i gezet. Ik h
 
 # Donderdag 19/09
 
+Vandaag heb ik informatie opgezocht over media queries die ik moet toepassen in het mini-project. Ik heb geleerd wat media queries inhouden, hoe je ze kunt gebruiken en waarom ze belangrijk zijn.
+
+* min-width en max-width: Voor het controleren van de breedte van het viewport.
+* min-height en max-height: Voor het controleren van de hoogte van het viewport.
+* orientation: Om te controleren of een apparaat in liggende (landscape) of staande (portrait) modus is.
+/* Media Queries voor responsief ontwerp */
+
+/* Voor schermen kleiner dan 960px */
+@media (max-width: 960px) {
+    .button {
+        padding: 12px 24px; /* Kleinere padding voor kleinere schermen */
+        font-size: 12px; /* Kleinere lettergrootte */
+    }
+
+    .intro-section {
+        padding: 40px 10px; /* Kleinere padding voor de introductie sectie */
+    }
+
+    .intro-section h1 {
+        font-size: 2.2rem; /* Kleinere lettergrootte voor de titel */
+    }
+
+    .intro-section p {
+        font-size: 1rem; /* Kleinere lettergrootte voor de paragraaf tekst */
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr; /* Eén kolom layout voor kleinere schermen */
+        padding: 20px; /* Kleinere padding */
+    }
+
+    .grid-item {
+        margin-bottom: 20px; /* Marges onder de grid-items */
+    }
+
+    .grid-item img {
+        height: auto; /* Automatische hoogte voor afbeeldingen */
+    }
+
+    .button {
+        padding: 12px 24px; /* Kleinere padding voor knoppen */
+        font-size: 12px; /* Kleinere lettergrootte */
+    }
+
+    h2 {
+        font-size: 4em; /* Kleinere lettergrootte voor h2 */
+        letter-spacing: 8px; /* Kleinere letterafstand */
+        margin-left: 50px; /* Kleinere marge aan de linkerkant */
+        top: -150px; /* Kleinere verticale verplaatsing */
+    }
+}
+
+/* Voor schermen kleiner dan 600px */
+@media (max-width: 600px) {
+    .button {
+        padding: 10px 20px; /* Nog kleinere padding voor zeer kleine schermen */
+        font-size: 10px; /* Nog kleinere lettergrootte */
+    }
+
+    .intro-section {
+        padding: 20px 10px; /* Nog kleinere padding voor de introductie sectie */
+    }
+
+    .intro-section h1 {
+        font-size: 1.8rem; /* Nog kleinere lettergrootte voor de titel */
+    }
+
+    .intro-section p {
+        font-size: 0.9rem; /* Nog kleinere lettergrootte voor de paragraaf tekst */
+    }
+
+    .grid-container {
+        padding: 10px; /* Nog kleinere padding */
+    }
+
+    .grid-item {
+        margin-bottom: 15px; /* Nog kleinere marges onder de grid-items */
+    }
+
+    .grid-item img {
+        height: 250px; 
+    }
+
+    .button {
+        padding: 10px 20px; /* Nog kleinere padding voor knoppen */
+        font-size: 10px; /* Nog kleinere lettergrootte */
+    }
+
+    h2 {
+        font-size: 3em; /* Nog kleinere lettergrootte voor h2 */
+        letter-spacing: 6px; /* Nog kleinere letterafstand */
+        margin-left: 20px; /* Nog kleinere marge aan de linkerkant */
+        top: -100px; /* Nog kleinere verticale verplaatsing */
+        
+    }
+}
+
+
+# Maandag 23/9
+
+Vandaag moest ik een bedrijf kiezen waar ik mijn project voor de aankomende sprint aan wil werken. Het was lastig om een keuze te maken, omdat dit de eerste keer is dat ik zoiets doe. De product owner wil dat we de website aantrekkelijker en responsiever maken voor de gebruikers.
+
+Wat me direct opviel, is dat de huidige website van het bedrijf veel werk nodig heeft. De site ziet er saai uit en de informatie is overal verspreid, waardoor het een rommelige indruk maakt.
+
+Mijn plan is om inspiratie op te doen bij bedrijven die ze zelf hebben aanbevolen, zoals:
+
+[The New Yorker - Fiction and Poetry]
+(https://www.newyorker.com/fiction-and-poetry)
+[De Correspondent - Kiosk]
+(https://kiosk.decorrespondent.nl/)
+Ik wil ideeën opdoen voor het beste kleurenpalet dat past bij een journalistiek bedrijf en op zoek gaan naar de beste elementen om toe te passen in het project.
+
+
+# Woensdag 25/9
+
+Vandaag heb ik een Figma-design gemaakt om te kunnen beoordelen of mijn ontwerp een verbetering is ten opzichte van de huidige website. Hiermee wil ik visualiseren hoe de nieuwe lay-out en elementen eruit zouden kunnen zien en of ze daadwerkelijk bijdragen aan een betere gebruikservaring.
+
+Dit is de eerste keer dat ik eerst een design moet maken voordat ik begin met coderen. In het verleden had ik hier moeite mee; ik begon altijd met coderen en maakte daarna pas het design. Nu begrijp ik echter waarom het belangrijk is om eerst een design te maken: het geeft je veel meer inzicht en maakt het hele proces logischer en gestructureerder. Hierdoor kun je beter plannen en voorkom je dat je tijdens het coderen steeds aanpassingen moet doen.
+![Scherm­afbeelding ](https://github.com/user-attachments/assets/013870a8-79ba-40d8-90c9-b1e019cab7e7)
+
+
+Ik had vandaag oefeningen over het recht trekken van lijnen, waar ik nog moeite mee heb. Dit is iets waar ik verder aan moet werken. Daarnaast heb ik ook een sitemap gemaakt, wat helpt om een overzicht te krijgen van alle pagina's die de hele website moet hebben. Een sitemap is een visuele weergave van de structuur van een website en kan heel handig zijn bij het plannen en ontwerpen van een website. Het geeft duidelijk weer hoe de verschillende pagina's met elkaar verbonden zijn en helpt om het project overzichtelijk te houden tijdens de ontwikkeling.
 
 
 
-Maandag 20/09
-noem 3 dingen die je geleerd hebt
-wat ga e allemaal toepassen.
-layout, grid,
+# vrijdag 27/9
 
+Vandaag heb ik feedback ontvangen van Robin over mijn HTML-code en moet ik enkele aanpassingen doorvoeren. Dit was zijn feedback:
+
+Font Awesome is wel handig, maar kan juist problematisch zijn voor gebruikers, vooral voor mensen die een screen reader gebruiken. Font Awesome zet namelijk bepaalde letters om naar icoontjes, zoals een letter A in een specifiek font om een icoon te krijgen. Dit is echter een probleem voor screen readers, omdat ze dan alleen de letter voorlezen, zonder dat duidelijk wordt dat het om een icoon gaat. Daarnaast moet een gebruiker alle iconen van Font Awesome downloaden, ook als er maar een paar icoontjes op de pagina worden gebruikt. Dit kan nadelig zijn voor mensen met langzamere internetverbindingen.
+
+Robin raadde me daarom aan om SVG-iconen te gebruiken in plaats van Font Awesome. SVG's zijn schaalbare vectorafbeeldingen, die je direct kunt integreren in je HTML. Ze bieden meerdere voordelen, zoals betere toegankelijkheid en snellere laadtijden.
+
+Zijn suggestie was om iconen te downloaden als SVG-bestanden via een site zoals [SVGRepo](https://www.svgrepo.com/), deze in de assets-map van mijn website te plaatsen, en ze dan aan te roepen met een <img>-element in de HTML.
+
+Ik heb nog niet veel ervaring met SVG-elementen, dus dit is iets wat ik de komende periode verder moet onderzoeken om zijn feedback goed te kunnen verwerken.
+
+
+Maandag/31/9
+Vandaag heb ik uitleg gekregen over flow layout, inline en block elementen, en verschillende layoutmodellen in CSS. De focus lag voornamelijk op CSS Grid, een layout-systeem dat ik eigenlijk pas recentelijk probeer toe te passen in mijn opdrachten. Hoewel ik nog niet helemaal bekend ben met Grid, zie ik het potentieel en ben ik bezig om het beter onder de knie te krijgen.
+
+Ik heb opdrachten gekregen die specifiek gericht zijn op het werken met Grid. Deze moet ik nog afronden voordat ik de wijzigingen kan pushen naar de main branch. Daarnaast moet ik ook nog 9 user stories maken om mijn werk verder te structureren en duidelijkheid te creëren in wat er precies moet gebeuren.
+
+Het zal wat tijd en oefening kosten om alles goed toe te passen, maar ik merk al dat het werken met Grid een krachtige manier is om layouts flexibel en responsief te maken.
+
+
+IMG_6337.HEIC
+IMG_6338.HEIC
+![IMG_87F672988054-1](https://github.com/user-attachments/assets/d7cd2f2d-b3db-4391-86ec-953e00c8ed37)
+
+
+Dinsdag 1/10
+
+Vandaag heb ik onderzoek gedaan naar Flexbox, wat ik het meeste gebruik in mijn code. Ik merk echter dat ik vaak informatie moet opzoeken over de juiste Flexbox-elementen en hoe ze werken. Daarom heb ik besloten een soort notitieboek bij te houden waarin ik mijn kennis over verschillende elementen kan opschrijven. Dit biedt me een handig overzicht dat ik steeds kan raadplegen wanneer ik weer met Flexbox werk, waardoor het duidelijker en eenvoudiger wordt.
+
+De volgende stap die ik wil gaan documenteren, is CSS Grid, zodat ik dit layout-systeem beter kan begrijpen en toepassen in mijn toekomstige projecten.
+
+IMG_6315.HEIC
+IMG_6316.heic
+IMG_6317.HEIC
