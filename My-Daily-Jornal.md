@@ -252,8 +252,12 @@ Dinsdag 1/10
 
 Vandaag heb ik onderzoek gedaan naar Flexbox, wat ik het meeste gebruik in mijn code. Ik merk echter dat ik vaak informatie moet opzoeken over de juiste Flexbox-elementen en hoe ze werken. Daarom heb ik besloten een soort notitieboek bij te houden waarin ik mijn kennis over verschillende elementen kan opschrijven. Dit biedt me een handig overzicht dat ik steeds kan raadplegen wanneer ik weer met Flexbox werk, waardoor het duidelijker en eenvoudiger wordt.
 
-
 De volgende stap die ik wil gaan documenteren, is CSS Grid, zodat ik dit layout-systeem beter kan begrijpen en toepassen in mijn toekomstige projecten.
+
+![IMG_6315](https://github.com/user-attachments/assets/9b3e779f-8ac6-43d3-8f32-2f118770871b)
+![IMG_6316](https://github.com/user-attachments/assets/9997855a-1173-43d5-80fb-0c16d1ebf6bd)
+
+![IMG_6317](https://github.com/user-attachments/assets/6b621b43-7830-4069-b7e4-9493b0f1be8c)
 
 
 # Woensdag 2/10
