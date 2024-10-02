@@ -257,9 +257,7 @@ De volgende stap die ik wil gaan documenteren, is CSS Grid, zodat ik dit layout-
 
 
 # Woensdag 2/10
-
-Vandaag heb ik een workshop gevolgd over essentiële schrijf- en coderingsregels. Ik leerde dat het belangrijk is om teksten te schrijven in heldere en begrijpelijke zinnen van maximaal 10 woorden. Het gebruik van hoofdletters moet worden vermeden, en Text-align Justify mag niet worden toegepast. Centraal uitlijnen is alleen toegestaan voor korte teksten van 1 tot 3 regels. Ook kreeg ik uitleg over de eenheden 'vh' en de functie 'clamp', die nuttig zijn voor het optimaliseren van lay-outs en het beter structureren van mijn werk. maar over Vandaag heb ik een workshop gevolgd over essentiële schrijf- en coderingsregels. Ik leerde dat het belangrijk is om teksten te schrijven in heldere en begrijpelijke zinnen van maximaal 10 woorden. Het gebruik van hoofdletters moet worden vermijden, en Text-align Justify mag niet worden toegepast. Centraal uitlijnen is alleen toegestaan voor korte teksten van 1 tot 3 regels. Ook kreeg ik uitleg over de eenheden 'vh' en de functie 'clamp', die nuttig zijn voor het optimaliseren van lay-outs en het beter structureren van mijn werk. clamp is nog nieuw voor mij  over dit moet ik nog onderzoek gaan doen.
-
+Vandaag had ik een workshop over schrijf- en coderingsregels. Ik leerde dat het belangrijk is om code te schrijven in regels van maximaal 10 woorden. Dit helpt om de leesbaarheid en focus te verbeteren. Hoofdletters moeten vermeden worden, en 'justify' mag niet gebruikt worden in de lay-out. Centraal uitlijnen mag alleen voor korte teksten van 1 tot 3 regels. Sanne gaf uitleg over de eenheden 'vh' en de functie 'clamp', die nuttig zijn voor het optimaliseren van lay-outs en het beter structureren van de code. De functie 'clamp' is nog nieuw voor mij, dus ik moet hier meer onderzoek naar doen. Kaan D ging me ook helpen door uit te leggen hoe GitHub Desktop werkt en waarom het beter is om via de desktop te clonen en pushen, in plaats van via de terminal die ik altijd gebruik.
 
 .article-content {
     max-width: 800px;
