@@ -262,3 +262,5 @@ Vandaag heb ik onderzoek gedaan naar Flexbox, wat ik het meeste gebruik in mijn 
 De volgende stap die ik wil gaan documenteren, is CSS Grid, zodat ik dit layout-systeem beter kan begrijpen en toepassen in mijn toekomstige projecten.
 
 
+# Woensdag 2/10
+
