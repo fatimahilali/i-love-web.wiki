@@ -280,7 +280,7 @@ Dynamische padding: 2vw – De padding varieert afhankelijk van de breedte van h
 
 
 
-![IMG_87F672988054-1](https://github.com/user-attachments/assets/a0011380-2fb3-41d4-89bc-c27d325df72f)
+
 
 ![af2e2d54-4fd7-4ff0-84d3-418921edeaa9](https://github.com/user-attachments/assets/c2512e9c-1bd7-4333-bf09-32be1f549801)
 
