@@ -245,6 +245,7 @@ Ik heb opdrachten gekregen die specifiek gericht zijn op het werken met Grid. De
 
 Het zal wat tijd en oefening kosten om alles goed toe te passen, maar ik merk al dat het werken met Grid een krachtige manier is om layouts flexibel en responsief te maken.
 
+![IMG_6EEECF4D7B4E-1](https://github.com/user-attachments/assets/3a5834dc-f580-48eb-b89f-f6d4b93cc299)
 
 
 Dinsdag 1/10
@@ -257,5 +258,28 @@ De volgende stap die ik wil gaan documenteren, is CSS Grid, zodat ik dit layout-
 
 # Woensdag 2/10
 
-Vandaag heb ik een workshop gevolgd over essentiële schrijf- en coderingsregels. Ik leerde dat het belangrijk is om teksten te schrijven in heldere en begrijpelijke zinnen van maximaal 10 woorden. Het gebruik van hoofdletters moet worden vermeden, en Text-align Justify mag niet worden toegepast. Centraal uitlijnen is alleen toegestaan voor korte teksten van 1 tot 3 regels. Ook kreeg ik uitleg over de eenheden 'vh' en de functie 'clamp', die nuttig zijn voor het optimaliseren van lay-outs en het beter structureren van mijn werk. maar over Vandaag heb ik een workshop gevolgd over essentiële schrijf- en coderingsregels. Ik leerde dat het belangrijk is om teksten te schrijven in heldere en begrijpelijke zinnen van maximaal 10 woorden. Het gebruik van hoofdletters moet worden vermeden, en Text-align Justify mag niet worden toegepast. Centraal uitlijnen is alleen toegestaan voor korte teksten van 1 tot 3 regels. Ook kreeg ik uitleg over de eenheden 'vh' en de functie 'clamp', die nuttig zijn voor het optimaliseren van lay-outs en het beter structureren van mijn werk. clamp is nog nieuw voor mij  over dit moet ik nog onderzoek gaan doen.
+Vandaag heb ik een workshop gevolgd over essentiële schrijf- en coderingsregels. Ik leerde dat het belangrijk is om teksten te schrijven in heldere en begrijpelijke zinnen van maximaal 10 woorden. Het gebruik van hoofdletters moet worden vermeden, en Text-align Justify mag niet worden toegepast. Centraal uitlijnen is alleen toegestaan voor korte teksten van 1 tot 3 regels. Ook kreeg ik uitleg over de eenheden 'vh' en de functie 'clamp', die nuttig zijn voor het optimaliseren van lay-outs en het beter structureren van mijn werk. maar over Vandaag heb ik een workshop gevolgd over essentiële schrijf- en coderingsregels. Ik leerde dat het belangrijk is om teksten te schrijven in heldere en begrijpelijke zinnen van maximaal 10 woorden. Het gebruik van hoofdletters moet worden vermijden, en Text-align Justify mag niet worden toegepast. Centraal uitlijnen is alleen toegestaan voor korte teksten van 1 tot 3 regels. Ook kreeg ik uitleg over de eenheden 'vh' en de functie 'clamp', die nuttig zijn voor het optimaliseren van lay-outs en het beter structureren van mijn werk. clamp is nog nieuw voor mij  over dit moet ik nog onderzoek gaan doen.
+
+
+.article-content {
+    max-width: 800px;
+    margin: 0 auto;
+     padding: clamp(0.875rem, 2vw, 1rem);
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    min-height: 80vh; 
+}
+
+
+Minimale padding: 0.875rem (14px) – Dit is de kleinste waarde die de padding kan aannemen.
+Maximale padding: 1rem (16px) – Dit is de grootste waarde die de padding kan aannemen.
+Dynamische padding: 2vw – De padding varieert afhankelijk van de breedte van het scherm, maar blijft altijd tussen 14px en 16px.
+
+
+
+![IMG_87F672988054-1](https://github.com/user-attachments/assets/a0011380-2fb3-41d4-89bc-c27d325df72f)
+
+![af2e2d54-4fd7-4ff0-84d3-418921edeaa9](https://github.com/user-attachments/assets/c2512e9c-1bd7-4333-bf09-32be1f549801)
+
 
