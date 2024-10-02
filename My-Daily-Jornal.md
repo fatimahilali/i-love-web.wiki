@@ -246,21 +246,16 @@ Ik heb opdrachten gekregen die specifiek gericht zijn op het werken met Grid. De
 Het zal wat tijd en oefening kosten om alles goed toe te passen, maar ik merk al dat het werken met Grid een krachtige manier is om layouts flexibel en responsief te maken.
 
 
-IMG_6337.HEIC
-IMG_6338.HEIC
-![IMG_87F672988054-1](https://github.com/user-attachments/assets/d7cd2f2d-b3db-4391-86ec-953e00c8ed37)
-
 
 Dinsdag 1/10
 
 Vandaag heb ik onderzoek gedaan naar Flexbox, wat ik het meeste gebruik in mijn code. Ik merk echter dat ik vaak informatie moet opzoeken over de juiste Flexbox-elementen en hoe ze werken. Daarom heb ik besloten een soort notitieboek bij te houden waarin ik mijn kennis over verschillende elementen kan opschrijven. Dit biedt me een handig overzicht dat ik steeds kan raadplegen wanneer ik weer met Flexbox werk, waardoor het duidelijker en eenvoudiger wordt.
 
 
-
-
-
 De volgende stap die ik wil gaan documenteren, is CSS Grid, zodat ik dit layout-systeem beter kan begrijpen en toepassen in mijn toekomstige projecten.
 
 
 # Woensdag 2/10
+
+Vandaag heb ik een workshop gevolgd over essentiële schrijf- en coderingsregels. Ik leerde dat het belangrijk is om teksten te schrijven in heldere en begrijpelijke zinnen van maximaal 10 woorden. Het gebruik van hoofdletters moet worden vermeden, en Text-align Justify mag niet worden toegepast. Centraal uitlijnen is alleen toegestaan voor korte teksten van 1 tot 3 regels. Ook kreeg ik uitleg over de eenheden 'vh' en de functie 'clamp', die nuttig zijn voor het optimaliseren van lay-outs en het beter structureren van mijn werk. maar over Vandaag heb ik een workshop gevolgd over essentiële schrijf- en coderingsregels. Ik leerde dat het belangrijk is om teksten te schrijven in heldere en begrijpelijke zinnen van maximaal 10 woorden. Het gebruik van hoofdletters moet worden vermeden, en Text-align Justify mag niet worden toegepast. Centraal uitlijnen is alleen toegestaan voor korte teksten van 1 tot 3 regels. Ook kreeg ik uitleg over de eenheden 'vh' en de functie 'clamp', die nuttig zijn voor het optimaliseren van lay-outs en het beter structureren van mijn werk. clamp is nog nieuw voor mij  over dit moet ik nog onderzoek gaan doen.
 
