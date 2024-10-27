@@ -280,8 +280,76 @@ Dynamische padding: 2vw – De padding varieert afhankelijk van de breedte van h
 
 
 
-
-
 ![af2e2d54-4fd7-4ff0-84d3-418921edeaa9](https://github.com/user-attachments/assets/c2512e9c-1bd7-4333-bf09-32be1f549801)
+
+
+![IMG_6340](https://github.com/user-attachments/assets/fe2389a1-60d0-4f27-a4f3-26664f809da5)
+
+
+# Vrijdag 4/10
+
+Vandaag liet iedereen zijn eigen versie van de CSS grid layout zien voor dezelfde opdracht. Het was interessant om te zien hoe iedereen met een andere aanpak toch hetzelfde resultaat bereikte. Hoewel ik de basis begin te begrijpen, heb ik het nog niet helemaal onder de knie. Er zijn zoveel opties en structuren dat het soms verwarrend wordt. Ik moet nog meer oefenen om goed te snappen hoe ik elementen precies moet ordenen en positioneren. Maar door deze variaties heb ik wel gezien hoe flexibel CSS grid is en hoe ik het in de toekomst kan gebruiken.
+
+![IMG_6365](https://github.com/user-attachments/assets/652ff91d-ae70-4c3a-be5e-6b3638268849)
+![IMG_6365 2](https://github.com/user-attachments/assets/5a3ebeab-d4f5-4909-b5b5-38430aebe243)
+
+
+# Maandag 14/10
+
+Wat ik vandaag heb gedaan en geleerd:
+Vandaag heb ik me verder verdiept in de WCAG-richtlijnen en geleerd hoe een audit kan helpen om een website toegankelijker te maken. Ik begrijp nu beter hoe we kunnen testen op zaken als contrast, navigatie, en leesbaarheid om ervoor te zorgen dat een website aan de WCAG-standaarden voldoet.
+
+Wat ik nog moet doen voor de presentatie van woensdag:
+
+Een geschikte website vinden om te analyseren voor de WCAG-audit.
+De layout-house test uitvoeren en controleren op toegankelijkheidscriteria.
+De checklist gebruiken om systematisch te testen en de resultaten vast te leggen.
+De opdracht voor de presentatie afronden en de bevindingen en verbeterpunten voorbereiden voor bespreking.
+
+
+![IMG_6475](https://github.com/user-attachments/assets/9a733d2f-180a-47fc-8323-d10b2eec4c62)
+
+
+# Woensdag 16/10
+
+Vandaag heb ik deelgenomen aan de WCAG-auditpresentaties, waarin we onze onderzoeksresultaten over de toegankelijkheid van bestaande websites bespraken. We kregen feedback op indicatoren 1.3.2 en 1.3.3, wat me hielp om dieper inzicht te krijgen in het rapporteren van onze bevindingen.
+
+3 Dingen die ik heb geleerd:
+
+Hoe ik toegankelijkheidsproblemen duidelijk en effectief kan rapporteren.
+Het belang van nette HTML-structuur voor een betere gebruikerservaring.
+De impact van specifieke WCAG-indicatoren (zoals 1.3.2 en 1.3.3) op de leesbaarheid en bruikbaarheid van websites.
+6 Onderwerpen uit de Workshop en Toepassing op Mijn Opdracht:
+
+Inhoudelijke Structuur – Belangrijk om de HTML-structuur helder te houden; kan ik toepassen door mijn website overzichtelijk te structureren.
+Formulieren en Labeling – Noodzakelijk voor gebruiksvriendelijkheid; ik zal controleren of labels duidelijk zijn voor screenreaders.
+Contrast en Leesbaarheid – Een van de WCAG-vereisten; kan ik testen door de kleurcontrasten te controleren.
+Navigatiegemak – Helpt gebruikers met beperkte mobiliteit; ik ga na of mijn website toegankelijk navigeert met toetsenbordgebruik.
+Alternatieve Tekst voor Afbeeldingen – Dit zorgt dat visuele content ook voor slechtzienden toegankelijk is; ik check of alle afbeeldingen een beschrijvende alt-tekst hebben.
+Responsieve Layout – Van belang voor mobiele gebruikers; ik pas dit toe door mijn layout voor verschillende schermformaten te testen.
+![9d02b27d-31ad-4cc1-afa4-a2572fb8999d](https://github.com/user-attachments/assets/296928af-3d50-4331-a9dd-f0a04e07cfd3)
+![396c7781-d5fe-436e-8e90-08936af4cc7d](https://github.com/user-attachments/assets/074573e2-ced3-4e1f-8dc8-723a1317ff07)
+
+# Vrijdag 18/10
+Vandaag heb ik de workshop We ♥ Web bijgewoond met Dion Pieters, een Creative Developer en docent bij FDND. Dion gaf een presentatie over zijn portfolio en website, [dionpieters.dev](http://dionpieters.dev/), en vertelde over zijn proces en benadering als ontwikkelaar. Hij deelde waardevolle inzichten in het combineren van creativiteit en technische vaardigheden voor het bouwen van een sterk portfolio.
+
+# Maandag 21/10
+Vandaag heb ik deelgenomen aan de workshop Kleur en Contrast, waarin we leerden hoe je sterke kleurcontrasten kunt ontwerpen en meten om websites toegankelijker te maken voor alle gebruikers. Koop legde uit hoe belangrijk kleurcontrasten zijn voor mensen met visuele beperkingen en gaf ons tools en tips om dit in ons eigen werk toe te passen.
+
+Belangrijkste inzichten:
+
+Ontwerpen met Toegankelijkheid in Gedachte: Goede kleurcontrasten maken het voor gebruikers met een visuele beperking makkelijker om tekst en elementen op een pagina te onderscheiden.
+Kleurcontrast Meten: We leerden hoe we met hulpmiddelen zoals de WCAG-kleurenchecker en contrast-analysetools kunnen controleren of de kleurcombinaties voldoen aan de aanbevolen contrastverhoudingen (minimaal 4.5:1 voor tekst).
+Effect van Kleurenkeuze op Leesbaarheid en Gebruiksgemak: Door contrastbewust te kiezen, kun je leesbaarheid verbeteren zonder het esthetische aspect van de website te verliezen.
+![IMG_6643](https://github.com/user-attachments/assets/0275d2f3-c6cc-48db-b3e4-449910a4bee2)
+![IMG_6644](https://github.com/user-attachments/assets/f7c66376-3c70-4e31-896c-4e54ff0e4ef9)
+
+
+# vrijdag 26/10
+
+Vandaag hebben we teruggekeken op Sprint 3 en besproken wat goed ging en wat beter kan.
+
+We kregen ook uitleg over het assessment. We hebben besproken hoe we ons portfolio moeten inleveren en wat de vereisten zijn. Nu weten we beter wat we kunnen verwachten en kunnen we goed aan de slag met de laatste aanpassingen.
+
 
 
