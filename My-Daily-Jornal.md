@@ -197,6 +197,10 @@ Vandaag heb ik informatie opgezocht over media queries die ik moet toepassen in 
     }
 }
 
+# Vrijdag 20/9
+Retrospect Squad Page
+
+![IMG_6651](https://github.com/user-attachments/assets/cdc626af-b58c-4982-840f-45293c156c1a)
 
 # Maandag 23/9
 
@@ -281,6 +285,7 @@ Dynamische padding: 2vw – De padding varieert afhankelijk van de breedte van h
 
 
 ![af2e2d54-4fd7-4ff0-84d3-418921edeaa9](https://github.com/user-attachments/assets/c2512e9c-1bd7-4333-bf09-32be1f549801)
+![IMG_6646](https://github.com/user-attachments/assets/a7d8a2d2-cecc-4b5b-adfb-eb14d42c70fd)
 
 
 ![IMG_6340](https://github.com/user-attachments/assets/fe2389a1-60d0-4f27-a4f3-26664f809da5)
@@ -289,9 +294,21 @@ Dynamische padding: 2vw – De padding varieert afhankelijk van de breedte van h
 # Vrijdag 4/10
 
 Vandaag liet iedereen zijn eigen versie van de CSS grid layout zien voor dezelfde opdracht. Het was interessant om te zien hoe iedereen met een andere aanpak toch hetzelfde resultaat bereikte. Hoewel ik de basis begin te begrijpen, heb ik het nog niet helemaal onder de knie. Er zijn zoveel opties en structuren dat het soms verwarrend wordt. Ik moet nog meer oefenen om goed te snappen hoe ik elementen precies moet ordenen en positioneren. Maar door deze variaties heb ik wel gezien hoe flexibel CSS grid is en hoe ik het in de toekomst kan gebruiken.
-
+![IMG_6650](https://github.com/user-attachments/assets/3f8e7611-d647-4a11-859e-6bc30b72ed7a)
 ![IMG_6365](https://github.com/user-attachments/assets/652ff91d-ae70-4c3a-be5e-6b3638268849)
 ![IMG_6365 2](https://github.com/user-attachments/assets/5a3ebeab-d4f5-4909-b5b5-38430aebe243)
+
+
+# Donderdag 10/10
+Sprint revieuw met de opdrachtgever
+
+![IMG_6440](https://github.com/user-attachments/assets/ff829013-f122-41b8-8fe3-2002abd80e6a)
+
+
+# vrijdag 11/10
+
+Retrospect sprint 2 terugkijken op de afgelopen 3 weken, wat heb ik allemaal geleerd en wat kan ik  de volgende keer beter doen.
+![IMG_6649](https://github.com/user-attachments/assets/2272c421-43dd-4110-ab15-7f5c39efff42)
 
 
 # Maandag 14/10
@@ -333,6 +350,8 @@ Responsieve Layout – Van belang voor mobiele gebruikers; ik pas dit toe door m
 # Vrijdag 18/10
 Vandaag heb ik de workshop We ♥ Web bijgewoond met Dion Pieters, een Creative Developer en docent bij FDND. Dion gaf een presentatie over zijn portfolio en website, [dionpieters.dev](http://dionpieters.dev/), en vertelde over zijn proces en benadering als ontwikkelaar. Hij deelde waardevolle inzichten in het combineren van creativiteit en technische vaardigheden voor het bouwen van een sterk portfolio.
 
+![IMG_6648](https://github.com/user-attachments/assets/12079c11-0bf5-4f02-b9de-47714e0a51bb)
+
 # Maandag 21/10
 Vandaag heb ik deelgenomen aan de workshop Kleur en Contrast, waarin we leerden hoe je sterke kleurcontrasten kunt ontwerpen en meten om websites toegankelijker te maken voor alle gebruikers. Koop legde uit hoe belangrijk kleurcontrasten zijn voor mensen met visuele beperkingen en gaf ons tools en tips om dit in ons eigen werk toe te passen.
 
@@ -350,6 +369,7 @@ Effect van Kleurenkeuze op Leesbaarheid en Gebruiksgemak: Door contrastbewust te
 Vandaag hebben we teruggekeken op Sprint 3 en besproken wat goed ging en wat beter kan.
 
 We kregen ook uitleg over het assessment. We hebben besproken hoe we ons portfolio moeten inleveren en wat de vereisten zijn. Nu weten we beter wat we kunnen verwachten en kunnen we goed aan de slag met de laatste aanpassingen.
+![dfc2e9e4-aa19-427a-a454-e9472ffc6775](https://github.com/user-attachments/assets/fa28ed8a-0e6e-41b9-a308-de0e946c3fb0)
 
 
 
